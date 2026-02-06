@@ -64,4 +64,4 @@ The script will find your team, list all repositories, and grant them read-only 
 
 ## License
 
-Feel free to use and modify as needed for your GitHub organization.
+Feel free to use and modify as needed.
